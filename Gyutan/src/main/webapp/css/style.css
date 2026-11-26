@@ -1,0 +1,179 @@
+
+/* ページ全体 */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f8f5ef;
+    color: #30251e;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ヘッダー */
+header {
+    background-color: #30251e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ナビゲーション */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* メインコンテンツ */
+main {
+    flex: 1;
+    max-width: 900px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* 店舗紹介文 */
+.welcome {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* 検索フォームの領域 */
+.search {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* 検索フォーム */
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* テキストボックス */
+input[type="text"] {
+    width: 60%;
+    min-width: 0;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* 検索ボタン */
+button {
+    background-color: #913c2b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #702d20;
+}
+
+/* 補足説明 */
+.hint {
+    font-size: 14px;
+    color: #777;
+}
+
+
+
+
+/* 各ページのタイトル */
+.page-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* コンテンツ領域 */
+.content {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+/* 店舗情報テーブル */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.info-table th,
+.info-table td {
+    border-bottom: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+}
+
+.info-table th {
+    background-color: #f8f5ef;
+    width: 25%;
+}
+
+/* Googleマップ */
+.store-map {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+/* メニューの見出し */
+.menu-title {
+    border-bottom: 2px solid #913c2b;
+    padding-bottom: 10px;
+}
+
+/* メニュー表 */
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.menu-table td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* メニューの価格 */
+.menu-table td:last-child {
+    text-align: right;
+    color: #913c2b;
+    font-weight: bold;
+}
+
+/* 通販商品 */
+.product {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.product h3 {
+    margin-top: 0;
+}
+
+/* 通販商品の価格 */
+.price {
+    color: #913c2b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
